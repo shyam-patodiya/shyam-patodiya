@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="28" role="img" aria-label="AG-GRID">
+  <title>AG-GRID</title>
+  <rect width="93" height="28" fill="#F0B429"/>
+  <g transform="translate(8 7.0) scale(0.291667)">
+    
+    <rect fill="#55b4c8" x="51" y="10" width="7" height="8"/>
+    <path fill="#55b4c8" d="M58,10l-17,0l-8,8l25,0l0,-8Z"/>
+    <rect fill="#ff8c00" x="36" y="22" width="7" height="8"/>
+    <path fill="#ff8c00" d="M43,30l0,-7.995l-14,-0l-8.008,7.995l22.008,0Z"/>
+    <rect fill="#ff0000" x="24" y="34" width="7" height="8"/>
+    <path fill="#ff0000" d="M13,38.01l4,-4.01l14,0l0,8l-18,0l0,-3.99Z"/>
+    <rect fill="#ffffff" x="11" y="6" width="7" height="8"/>
+    <path fill="#ffffff" d="M41,10l-4,4l-26,0l0,-8l30,0l0,4Z"/>
+    <rect fill="#ffffff" x="16" y="18" width="7" height="8"/>
+    <path fill="#ffffff" d="M16,26l9,0l8,-8l-17,-0l0,8Z"/>
+    <rect fill="#ffffff" x="6" y="30" width="7" height="8"/>
+    <path fill="#ffffff" d="M6,37.988l7,0.012l7.992,-8l-14.992,-0.047l-0,8.035Z"/>
+
+  </g>
+  <text x="56.5" y="18" fill="#111111" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="700">AG-GRID</text>
+</svg>

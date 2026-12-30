@@ -17,9 +17,9 @@ Fullstack Developer with **4+ years of experience** building scalable, productio
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=ngrx&logoColor=white)  
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Angular Material](https://img.shields.io/badge/Angular_Material-607D8B?style=for-the-badge&logo=angular&logoColor=white)
+![Angular Material](https://img.shields.io/badge/Angular_Material-607D8B?style=for-the-badge&logo=materialdesign&logoColor=white)
 ![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=for-the-badge&logo=primeng&logoColor=white)
-![Syncfusion](https://img.shields.io/badge/Syncfusion-0078D4?style=for-the-badge&logo=dotnet&logoColor=white)
+<img alt="Syncfusion" src="./assets/syncfusion-badge.png" height="28">
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 
@@ -31,19 +31,19 @@ Fullstack Developer with **4+ years of experience** building scalable, productio
 
 ### Data Visualisation & Mapping
 
-![ag-Grid](https://img.shields.io/badge/ag--Grid-F0B429?style=for-the-badge&logo=javascript&logoColor=black)
-![ApexCharts](https://img.shields.io/badge/ApexCharts-008FFB?style=for-the-badge&logo=javascript&logoColor=white)
+![ag-Grid](./assets/ag-grid-badge.svg)
+<img alt="ApexCharts" src="./assets/apexcharts-badge.png" height="28">
 ![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=for-the-badge&logo=apache-echarts&logoColor=white)
-![Highcharts](https://img.shields.io/badge/Highcharts-1B4F72?style=for-the-badge&logo=javascript&logoColor=white)
+![Highcharts](./assets/highcharts-badge.svg)
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![vis-timeline](https://img.shields.io/badge/vis--timeline-4A90D9?style=for-the-badge&logo=javascript&logoColor=white)
-![jsPDF](https://img.shields.io/badge/jsPDF-E44D26?style=for-the-badge&logo=javascript&logoColor=white)
+<img alt="vis-timeline" src="./assets/vis-timeline-badge.png" height="28">
+<img alt="jsPDF" src="./assets/jspdf-badge.png" height="28">
 
 ### Low-Code / No-Code Platforms
 
-![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![AppSheet](https://img.shields.io/badge/AppSheet-00A86B?style=for-the-badge&logo=google&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+<img alt="AppSheet" src="./assets/appsheet-badge.png" height="28">
 
 ### Backend & APIs
 
@@ -53,7 +53,7 @@ Fullstack Developer with **4+ years of experience** building scalable, productio
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)  
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 ### Databases
@@ -74,16 +74,16 @@ Fullstack Developer with **4+ years of experience** building scalable, productio
 
 ### Testing
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Playwright](./assets/playwright-badge.svg)
 
 ---
 
 ## 🛠️ Solutions & Integrations
 
-Beyond standard frameworks, we build robust, real-world systems:
+Beyond standard frameworks, I build robust, real-world systems:
 
-- **Enterprise Dashboards** — Angular apps with ag-Grid, Gantt charts, ApexCharts, ECharts, Mapbox, vis-timeline, PDF export pipelines, role-based authentication, and bilingual EN/AR RTL support.
-- **Project Management Systems** — Custom PM tools built on AppSheet + Google Sheets + Apps Script; handling engineering investigation workflows across structural, fire/smoke, water damage, and wind/hail categories. Includes role-based access, virtual columns, archiving logic, financial summaries, and automated notification engines.
+- **Enterprise Dashboards** — Data-rich web apps with ag-Grid, Gantt charts, ApexCharts, ECharts, Mapbox, vis-timeline, PDF export pipelines, role-based authentication, and bilingual EN/AR RTL support.
+- **Project Management Systems** — Custom PM tools built on AppSheet and Apps Script; handling engineering investigation workflows across structural, fire/smoke, water damage, and wind/hail categories. Includes role-based access, virtual columns, archiving logic, financial summaries, and automated notification engines.
 - **No-Code / Low-Code Platforms** — Advanced AppSheet configurations with complex formulas, enum management, date formatting, and slice-based views for different stakeholder roles.
 - **AI-Assisted Development** — Integrating Claude Code, Cursor AI, and MCP servers into daily workflows. Custom CLAUDE.md configurations and project SOPs for consistent, accelerated delivery.
 - **PDF & Document Automation** — Payload generation pipelines for complex nested form structures; programmatic document creation and export.
@@ -101,7 +101,7 @@ Beyond standard frameworks, we build robust, real-world systems:
 
 ---
 
-## 📬 Connect With Us
+## 📬 Connect
 
 - 🌐 Website: [logicwiseworks.com](https://logicwiseworks.com/)
 - ✉️ Email: [shyam@logicwiseworks.com](mailto:shyam@logicwiseworks.com)
